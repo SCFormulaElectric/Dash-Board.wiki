@@ -24,6 +24,14 @@ HWSERIAL.print("\xFF\xFF\xFF");
 - txt refers to which part of the button class you want to change
 - to send "HELLO", you need to do it as such: \"HELLO"\ 
 
-Sources
+```
+if (HWSERIAL.available() > 0) {
+    incomingByte = HWSERIAL.read();
+    Serial.print("UART received: ");
+    Serial.println(incomingByte, HEX);
+}
+```
+
+##Sources
 - https://www.pjrc.com/teensy/td_uart.html
 - https://seithan.com/Easy-Nextion-Library/Use-Nextion-General-View/
