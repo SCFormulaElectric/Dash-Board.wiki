@@ -35,3 +35,4 @@ if (HWSERIAL.available() > 0) {
 ##Sources
 - https://www.pjrc.com/teensy/td_uart.html
 - https://seithan.com/Easy-Nextion-Library/Use-Nextion-General-View/
+- https://nextion.tech/instruction-set/
