@@ -11,7 +11,7 @@ For the Teensy pins, refer to the laminated sheet in the Comms box. You can use 
 
 Now in the code, we set LoopBackMode and SelfReceptionMode to false to stop sending the message internally. The messages will now to through the TX pin and be received at RX. Also, add the line const uint32_t errorCode2 = ACAN_T4::can2.begin (settings); to initialize the 2nd CAN transceiver (under errorCode). At the bottom in the loop, change if (ACAN_T4::can1.receive (message)) to if (ACAN_T4::can2.receive (message)). Run the code and make sure Sent and Received both appear in the serial monitor. Next unplug the connection b/t CAN1 and CAN2 (either CANH or CANL) and make sure that only Sent appears in the Serial monitor after that.
 # Communicating with the Arduino 
-Configure just 1 CAN module to the Teensy this time. You can use CRX1 and CTX1 (but it's up to you). Connect the 2nd CAN module to the Arduino through the CAN shield. Again, make sure the CANHs connect and the CANLs connect. 
+Configure just 1 CAN module to the Teensy this time. You can use CRX1 and CTX1 (but it's up to you). Connect the 2 wires to the Arduino through the CAN shield. Again, make sure the CANHs connect and the CANLs connect. For the Arduino, use the code in CAN_Test.ino and for the Teensy, you can use the same code as above, but just with one CAN module. 
 # Sources
 - www.pjrc.com/teensy
 - https://www.pjrc.com/teensy/td_download.html
