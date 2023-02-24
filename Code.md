@@ -1,6 +1,9 @@
 
 # Getting Started
 We will be using the TeensyDuino 2.0 IDE to program the Teensy 4.1. PJRC (https://www.pjrc.com/teensy/td_download.html) walks you through the installation process. Make sure that you download the Teensy Loader as well (https://www.pjrc.com/teensy/loader.html).
+
+***
+
 # CAN function
 ## Initial Test
 Download the acan_t4 library using this link: https://github.com/pierremolinaro/acan-t4. This is a CAN library for Teensy 4.Xs and it includes a long documentation. Then on the TeensyDuino, click Files, then Examples, then acan_t4, then LoopbackDemoCAN1. Or you can copy the code from the github (same file name). Run the code and in Serial monitor, make sure it prints both Sent AND Received. Right now, LoopBackMode and SelfReceptionMode is set to true, so the message is sent and received internally.
