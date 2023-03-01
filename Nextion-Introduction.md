@@ -3,7 +3,7 @@ LCD screen that'll serve as the car's dashboard screen. It'll display relevant i
 # Getting Started
 Download the Nextion IDE [here](https://nextion.tech/nextion-editor/).IDE available only for Windows 😭. 
 
-# Testing
+# Quick Test
 
 # Coding Nextion
 Walks through snippets of code to explain
