@@ -8,4 +8,3 @@
 - [Male Headers](https://www.amazon.com/MCIGICM-Header-2-45mm-Arduino-Connector/dp/B07PKKY8BX/ref=sr_1_3?keywords=Male+Header&qid=1677640926&sr=8-3)
 
 
-![61wWDd92ZnL _AC_SL1001_](https://user-images.githubusercontent.com/85765786/222033725-d56db79a-d54d-451d-93a8-39e57b2192ce.jpg)
