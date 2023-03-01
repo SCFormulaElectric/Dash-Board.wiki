@@ -10,12 +10,17 @@ Select the appropriate Nextion screen.
 
 Select the orientation.
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image3.png|alt=octocat]]
+
+Select the font. EXTREMELY IMPORTANT STEP. WITHOUT SETTING A FONT, THE FILE WILL NOT UPLOAD
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image19.png|alt=octocat]]
+
+
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image8.png|alt=octocat]]
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image9.png|alt=octocat]]
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image10.png|alt=octocat]]
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image16.png|alt=octocat]]
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image19.png|alt=octocat]]
-\[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image24.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image24.png|alt=octocat]]
 
 
 ## Debugger Mode
