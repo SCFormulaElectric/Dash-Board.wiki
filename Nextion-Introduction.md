@@ -22,13 +22,7 @@ Serial refers to the Rx and Tx connections of the Teensy. Teensy has 8 serial po
 HWSERIAL.print("b0.txt=\"HELL0\"");
 HWSERIAL.print("\xFF\xFF\xFF");
 ```
-- To send to the Nextion, use the print Serial.print() function
-- Adhering to Nextion protocol is important to sending data to the screen
-- Every protocol message you send ends with "\xFF\xFF\xFF"
-- "b0.txt=\"HELL0\"" changes the button text to "HELLO"
-- b0 refers to the id of the button
-- txt refers to which part of the button class you want to change
-- to send "HELLO", you need to do it as such: \"HELLO"\ 
+To send to the Nextion, use the print Serial.print() function. Adhering to Nextion protocol is important to sending data to the screen. Every protocol message you send ends with "\xFF\xFF\xFF". "b0.txt=\"HELL0\"" changes the button text to "HELLO". b0 refers to the id of the button. txt refers to which part of the button class you want to change. To send "HELLO", you need to do it as such: \"HELLO"\. Refer [here](https://nextion.tech/instruction-set/) for more details on Nextion Protocol.
 
 ```
 if (HWSERIAL.available() > 0) {
