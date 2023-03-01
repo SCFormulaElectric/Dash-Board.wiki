@@ -3,7 +3,11 @@ LCD screen that'll serve as the car's dashboard screen. It'll display relevant i
 # Getting Started
 Download the Nextion IDE [here](https://nextion.tech/nextion-editor/). IDE available only for Windows 😭. 
 
-#Hardware Setup
+# Hardware Setup
+
+To flash the Nextion screen, you need the TTL adapter 
+
+asdf a
 
 # Quick Test
 
