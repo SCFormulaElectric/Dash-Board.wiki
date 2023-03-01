@@ -6,6 +6,14 @@ In terms of wiring, we will use the CAN nmodule. The Teensy has 2 CRX and CTX pi
 # Loopback Test
 No external wiring needed for this test. All the messages are sent internally. Click Files, then Examples, then acan_t4, then LoopbackDemoCAN1. Or you can copy the code from the github (same file name). Run the code and in Serial monitor, make sure it prints both Sent AND Received. Right now, LoopBackMode and SelfReceptionMode is set to true, so the message is sent and received internally.
 
+# Loopback Test Code
+Make sure that the following are set to true:
+'''
+settings.mLoopBackMode = true ;
+settings.mSelfReceptionMode = true ;
+'''
+
+
 # Sending and Receiving w/ 2 Modules
 Now we want to test communication from between 2 CAN modules. In the code, set LoopBackMode and SelfReceptionMode to false to stop sending the message internally. The messages will now to through the TX pin and be received at RX. Also, add the line const uint32_t errorCode2 = ACAN_T4::can2.begin (settings); to initialize the 2nd CAN transceiver (under errorCode). At the bottom in the loop, change if (ACAN_T4::can1.receive (message)) to if (ACAN_T4::can2.receive (message)). 
 Since we are using 2 CAN modules, configure it as described above for both modules (using both CRX2/CTX2 and CRX1/CTX1). Then wire the CANHs of both modules together and the CANLs of both modules together. 
