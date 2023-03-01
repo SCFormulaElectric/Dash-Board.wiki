@@ -17,10 +17,7 @@ void setup() {
   HWSERIAL.begin(9600);
 }
 ```
-- Serial1 refers to the Rx and Tx connections 
-- Teensy has 8 serial ports that reference different Rx and Tx pins
-- Serial1 references RX: pin 0 and TX: pin 1
-- (https://www.pjrc.com/teensy/td_uart.html)
+Serial refers to the Rx and Tx connections of the Teensy. Teensy has 8 serial ports that reference different Rx and Tx pins. Serial1 references RX: pin 0 and TX: pin 1. Refer to the [data sheet](https://www.pjrc.com/teensy/td_uart.html) for more information.
 ```
 HWSERIAL.print("b0.txt=\"HELL0\"");
 HWSERIAL.print("\xFF\xFF\xFF");
