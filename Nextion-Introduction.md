@@ -7,7 +7,7 @@ Download the Nextion IDE [here](https://nextion.tech/nextion-editor/). IDE avail
 
 To flash the Nextion screen, you need the TTL adapter. Follow the connections from the Nextion to the TTL adapter as follows:
 
-An alternate way to flash the Nextion is through a micro sd card. The Nextion also comes with its own adapter, but it's unreliable. 
+An alternate way to flash the Nextion is through a micro sd card. The Nextion also comes with its own adapter, but it's unreliable and not recommended.
 
 # Quick Test
 
