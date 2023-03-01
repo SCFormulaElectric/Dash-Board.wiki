@@ -1,4 +1,4 @@
-## You can also refer to [this video](https://www.youtube.com/watch?v=az9oHKhK7Uc) for this section. 
+You can also refer to [this video](https://www.youtube.com/watch?v=az9oHKhK7Uc) for this section. 
 # Teensy 4.1
 A 32-Bit Arduino-Compatible Microcontroller 
 We are using the Teensy 4.1 controller to read information from the VCU and send relevant data to the dash board.
