@@ -28,8 +28,8 @@ Run the code and make sure Sent and Received both appear in the serial monitor. 
 Make sure that the following are set to true:
 
 ```
-settings.mLoopBackMode = true ;
-settings.mSelfReceptionMode = true ;
+settings.mLoopBackMode = false ;
+settings.mSelfReceptionMode = false ;
 ```
 
 # Connection with the Arduino
