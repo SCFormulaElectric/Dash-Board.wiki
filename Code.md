@@ -14,3 +14,39 @@ For the Arduino, use the code in CAN_Test.ino and for the Teensy, you can use th
 ## W/ the VCU
 For the VCU, use the code in ________ and for the Teensy, also use the same code as above, but just with one CAN module (so delete the code for can2. ___Stuff about ID_____
 ## Reading the CAN Message
+
+
+
+# Nextion Connection
+Walks through snippets of code to explain
+```
+#define HWSERIAL Serial1
+
+void setup() {
+  Serial.begin(9600);
+  HWSERIAL.begin(9600);
+}
+```
+- Serial1 refers to the Rx and Tx connections 
+- Teensy has 8 serial ports that reference different Rx and Tx pins
+- Serial1 references RX: pin 0 and TX: pin 1
+- (https://www.pjrc.com/teensy/td_uart.html)
+```
+HWSERIAL.print("b0.txt=\"HELL0\"");
+HWSERIAL.print("\xFF\xFF\xFF");
+```
+- To send to the Nextion, use the print Serial.print() function
+- Adhering to Nextion protocol is important to sending data to the screen
+- Every protocol message you send ends with "\xFF\xFF\xFF"
+- "b0.txt=\"HELL0\"" changes the button text to "HELLO"
+- b0 refers to the id of the button
+- txt refers to which part of the button class you want to change
+- to send "HELLO", you need to do it as such: \"HELLO"\ 
+
+```
+if (HWSERIAL.available() > 0) {
+    incomingByte = HWSERIAL.read();
+    Serial.print("UART received: ");
+    Serial.println(incomingByte, HEX);
+}
+```
