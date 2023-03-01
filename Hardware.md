@@ -10,5 +10,7 @@ Next, we'll configure ending and receiving between 2 CAN modules. Make sure to c
 
 ## CAN to Arduino and VCU
 Configure just 1 CAN module to the Teensy this time. You can use CRX1 and CTX1 (but it's up to you). Connect the CANH and CANL to 2 wires connecting to the CANH and CANL on the Arduino Shield and the the VCU pins.  
+
 ![image](https://user-images.githubusercontent.com/109919362/222031072-322b032d-71b5-4738-b06a-f3c49a035b91.png)
+
 Check the VCU documentation for its CAN pin numbers.
