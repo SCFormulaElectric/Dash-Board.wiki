@@ -1,5 +1,5 @@
 # Setting up CAN
-For CAN software, we will be using the acan_t4 library. This is a CAN library for Teensy 4.Xs. Download it as a zip file from [this link](https://github.com/pierremolinaro/acan-t4). There is also a long pdf of documentation in extras (read this for a general understanding of the code). Next, open up the Teensyduino IDE and go to sketch, then include library, and add .zip library. 
+For CAN software, we will be using the acan_t4 library. This is a CAN library for Teensy 4.Xs. Download it as a zip file from [this link](https://github.com/pierremolinaro/acan-t4). There is also a long pdf of [documentation](https://github.com/pierremolinaro/acan-t4/blob/master/extras/acan-t4.pdf) (read this for a general understanding of the code). Next, open up the Teensyduino IDE and go to sketch, then include library, and add .zip library. 
 
 In terms of wiring, we will use the CAN nmodule. The Teensy has 2 CRX and CTX pins that are for CAN communication. Check the laminated sheet for information on Pin configuration but for reference, CRX1 = pin 23, CTX1 = pin 22, CRX2 = pin 0, and CTX2 = pin 1.  When connecting to the CAN module, you will need to connect 3.3 V and GND to it, then connect RX from the Teensy to RX on the module and same thing for TX. 
 
