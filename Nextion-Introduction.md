@@ -3,13 +3,13 @@ LCD screen that'll serve as the car's dashboard screen. It'll display relevant i
 # Getting Started
 Download the Nextion IDE [here](https://nextion.tech/nextion-editor/). IDE available only for Windows 😭. 
 Upon boot up, select file -> new -> create file
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image13.png|alt=octocat]]
 
 Select the appropriate Nextion screen. 
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image7.png|alt=octocat]]
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image8.png|alt=octocat]]
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image9.png|alt=octocat]]
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image10.png|alt=octocat]]
-[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image13.png|alt=octocat]]
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image16.png|alt=octocat]]
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image19.png|alt=octocat]]
 \[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image24.png|alt=octocat]]
