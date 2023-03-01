@@ -6,7 +6,8 @@ In terms of wiring, we will use the CAN nmodule. The Teensy has 2 CRX and CTX pi
 # Loopback Test
 No external wiring needed for this test. All the messages are sent internally. Click Files, then Examples, then acan_t4, then LoopbackDemoCAN1. Or you can copy the code from the github (same file name). Run the code and in Serial monitor, make sure it prints both Sent AND Received. Right now, LoopBackMode and SelfReceptionMode is set to true, so the message is sent and received internally.
 
-# Loopback Test Code
+## Loopback Test Code
+
 Make sure that the following are set to true:
 '''
 settings.mLoopBackMode = true ;
