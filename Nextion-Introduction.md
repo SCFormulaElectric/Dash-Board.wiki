@@ -6,6 +6,23 @@ Upon boot up, select file -> new -> create file
 
 Select the appropriate Nextion screen. 
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image7.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image8.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image9.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image10.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image11.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image12.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image13.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image14.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image15.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image16.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image17.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image18.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image19.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image20.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image21.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image22.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image23.png|alt=octocat]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image24.png|alt=octocat]]
 
 
 
