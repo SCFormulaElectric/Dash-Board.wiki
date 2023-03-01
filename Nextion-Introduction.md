@@ -21,7 +21,6 @@ Select the appropriate Nextion screen.
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image20.png|alt=octocat]]
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image21.png|alt=octocat]]
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image22.png|alt=octocat]]
-[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image23.png|alt=octocat]]
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image24.png|alt=octocat]]
 
 
