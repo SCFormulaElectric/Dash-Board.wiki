@@ -7,6 +7,9 @@ Upon boot up, select file -> new -> create file
 
 Select the appropriate Nextion screen. 
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image7.png|alt=octocat]]
+
+Select the orientation.
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image3.png|alt=octocat]]
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image8.png|alt=octocat]]
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image9.png|alt=octocat]]
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image10.png|alt=octocat]]
