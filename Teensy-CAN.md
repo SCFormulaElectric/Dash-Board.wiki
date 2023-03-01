@@ -15,3 +15,6 @@ Run the code and make sure Sent and Received both appear in the serial monitor. 
 
 # Connection with the Arduino
 Here we are sending/receiving through 1 module so disconnect CAN2. From the Arduino, there should be a CAN shield plugged into it with 2 connectors with CANH and CANL. Screw in 2 wires and connect CANH to CANH of the module and same thing with CANL. Use the code in CAN_Test.ino and for the Teensy, you can use the same code as above, but just with one CAN module (so delete the code for can2). Make sure to comment out sending code if receiving and vice versa.
+
+# Connection with the VCU
+Same thing as with the Arduino, just connect CANH and CANL to the CANH and CANL of the VCU. Refer to ______________ for the code for the VCU.
