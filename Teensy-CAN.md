@@ -10,10 +10,10 @@ No external wiring needed for this test. All the messages are sent internally. C
 
 Make sure that the following are set to true:
 
-'''
+```
 settings.mLoopBackMode = true ;
 settings.mSelfReceptionMode = true ;
-'''
+```
 
 
 # Sending and Receiving w/ 2 Modules
@@ -22,6 +22,15 @@ Since we are using 2 CAN modules, configure it as described above for both modul
 ![image](https://user-images.githubusercontent.com/109919362/222038975-98209069-1b4f-45c7-8f40-4794106b2a0a.png)
 
 Run the code and make sure Sent and Received both appear in the serial monitor. Next unplug the connection b/t CAN1 and CAN2 (either CANH or CANL) and make sure that only Sent appears in the Serial monitor after that.
+
+## 2 Mods Code
+
+Make sure that the following are set to true:
+
+```
+settings.mLoopBackMode = true ;
+settings.mSelfReceptionMode = true ;
+```
 
 # Connection with the Arduino
 Here we are sending/receiving through 1 module so disconnect CAN2. From the Arduino, there should be a CAN shield plugged into it with 2 connectors with CANH and CANL. Screw in 2 wires and connect CANH to CANH of the module and same thing with CANL. Use the code in CAN_Test.ino and for the Teensy, you can use the same code as above, but just with one CAN module (so delete the code for can2). Make sure to comment out sending code if receiving and vice versa.
