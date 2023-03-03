@@ -23,8 +23,6 @@ Since we are using 2 CAN modules, configure it as described above for both modul
 
 Run the code and make sure Sent and Received both appear in the serial monitor. Next unplug the connection b/t CAN1 and CAN2 (either CANH or CANL) and make sure that only Sent appears in the Serial monitor after that.
 
-## 2 Mods Code
-
 Make sure that the following are set to true:
 
 ```
