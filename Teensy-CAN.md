@@ -38,6 +38,7 @@ Here we are sending/receiving through 1 module so disconnect CAN2. From the Ardu
 # Connection with the VCU
 Same thing as with the Arduino, just connect CANH and CANL to the CANH and CANL of the VCU. Refer to ______________ for the code for the VCU.
 
+# General Code Understanding
 ```
 void loop () {
   if (gBlinkDate <= millis ()) {
