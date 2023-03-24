@@ -10,6 +10,8 @@ Open the TeensyDuino IDE and the Teensy Loader. In TeensyDuino, go into Tools an
 We will do a quick test to make sure the Teensy and IDE is working. Run the Arduino file called HelloWorldTest in the repo. 
 Click verify (the check mark), then the Loader should indicate to press the button on the Teensy. This will make sure that the code is uploaded properly. Click upload (the right arrow) and go into the Serial monitor to make sure it print.
 
+<br /> Notes: If you have problems verifying the code. Try to change the port of your IDE to the Teensy4.1.
+
 # Sources
 - www.pjrc.com/teensy
 - https://www.pjrc.com/teensy/td_download.html
