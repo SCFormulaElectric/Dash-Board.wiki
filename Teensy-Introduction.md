@@ -19,5 +19,6 @@ Click verify (the check mark), then the Loader should indicate to press the butt
 # Sources
 - www.pjrc.com/teensy
 - https://www.pjrc.com/teensy/td_download.html
+- https://www.youtube.com/watch?v=az9oHKhK7Uc
 
 
