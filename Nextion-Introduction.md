@@ -2,7 +2,7 @@
 LCD screen that'll serve as the car's dashboard screen. It'll display relevant information like battery life of the car to the driver.
 # Getting Started
 Download the Nextion IDE [here](https://nextion.tech/nextion-editor/). IDE available only for Windows 😭. 
-</br>Upon boot up, select file -> new -> create file
+<br> Upon boot up, select file -> new -> create file
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image13.png|alt=octocat]]
 
 Select the appropriate Nextion screen. 
