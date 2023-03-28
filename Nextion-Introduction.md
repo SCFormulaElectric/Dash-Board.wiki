@@ -36,7 +36,7 @@ This is an interactive simulation. Notice when you click on one of the buttons, 
 # Hardware Setup
 
 To flash the Nextion screen, you need the TTL adapter. Follow the connections from the Nextion to the TTL adapter as follows:
-[[(https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/ttladapterWithWires.jpg)]]
+[[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/ttladapterWithWires.jpg]]
 
 An alternate way to flash the Nextion is through a micro sd card. The Nextion also comes with its own adapter, but it's unreliable and not recommended.
 
