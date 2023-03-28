@@ -8,3 +8,4 @@
 - [Connector](https://www.digikey.com/en/products/detail/sparkfun-electronics/CAB-00512/6588357)
 - Other
         - [Can Transceiver](https://www.amazon.com/SN65HVD230-CAN-Board-Communication-Development/dp/B00KM6XMXO/ref=sr_1_9?crid=S4A094Q12YPO&keywords=mcp2551&qid=1667359319&qu=eyJxc2MiOiIzLjU3IiwicXNhIjoiMy4yNiIsInFzcCI6IjIuOTkifQ%3D%3D&sprefix=mcp2551%2Caps%2C159&sr=8-9&th=1)
+* 
