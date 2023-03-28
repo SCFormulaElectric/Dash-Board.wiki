@@ -30,7 +30,7 @@ Generate
 ## Debugger Mode
 Select debug on the menu bar to enter debugger mode. 
 
-This is an interactive simulation. Notice when you click on one of the buttons, a string of characters are returned in the terminal. Clicking on “ON” will output “65 00 01 00 FF FF FF”. The string of characters are the same between the two buttons except the third index. The third index signifies the ID. When you press the button, the Nextion screen will send a string of characters to the Teensy board through the Rx/Tx communication bus. The STM32 code will save the characters into an array. We take advantage of the similarity in the sent characters by only reading the 3rd element of the array (in this case 01 or 02). Based on the read characters, we can program the STM32 to toggle its lights. 
+This is an interactive simulation. Notice when you click on one of the buttons, a string of characters are returned in the terminal. Clicking on “ON” will output “65 00 01 00 FF FF FF”. The string of characters are the same between the two buttons except the third index. The third index signifies the ID. When you press the button, the Nextion screen will send a string of characters to the Teensy board through the Rx/Tx communication bus. ~~The STM32 code will save the characters into an array. We take advantage of the similarity in the sent characters by only reading the 3rd element of the array (in this case 01 or 02). Based on the read characters, we can program the STM32 to toggle its lights. 
 
 
 # Hardware Setup
