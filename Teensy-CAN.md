@@ -19,18 +19,16 @@ settings.mSelfReceptionMode = true ;
 # Sending and Receiving w/ 2 Modules
 Now we want to test communication from between 2 CAN modules. We are essentially doing a CAN loop back test except one CAN pair sends and the other CAN pair receives. They are connected to the same bus line.
 
-<br> In the code, set LoopBackMode and SelfReceptionMode to false to stop sending the message internally. The messages will now to through the TX pin and be received at RX. Also, add the line const uint32_t errorCode2 = ACAN_T4::can2.begin (settings); to initialize the 2nd CAN transceiver (under errorCode). At the bottom in the loop, change if (ACAN_T4::can1.receive (message)) to if (ACAN_T4::can2.receive (message)). 
-Since we are using 2 CAN modules, configure it as described above for both modules (using both CRX2/CTX2 and CRX1/CTX1). Then wire the CANHs of both modules together and the CANLs of both modules together. 
-![image](https://user-images.githubusercontent.com/109919362/222038975-98209069-1b4f-45c7-8f40-4794106b2a0a.png)
-
-Run the code and make sure Sent and Received both appear in the serial monitor. Next unplug the connection b/t CAN1 and CAN2 (either CANH or CANL) and make sure that only Sent appears in the Serial monitor after that.
-
-Make sure that the following are set to false:
-
+<br> In the code, set LoopBackMode and SelfReceptionMode to false to stop sending the message internally.
 ```
 settings.mLoopBackMode = false ;
 settings.mSelfReceptionMode = false ;
 ```
+<br> The messages will now to through the TX pin and be received at RX. Also, add the line const uint32_t errorCode2 = ACAN_T4::can2.begin (settings); to initialize the 2nd CAN transceiver (under errorCode). At the bottom in the loop, change if (ACAN_T4::can1.receive (message)) to if (ACAN_T4::can2.receive (message)). 
+Since we are using 2 CAN modules, configure it as described above for both modules (using both CRX2/CTX2 and CRX1/CTX1). Then wire the CANHs of both modules together and the CANLs of both modules together. 
+![image](https://user-images.githubusercontent.com/109919362/222038975-98209069-1b4f-45c7-8f40-4794106b2a0a.png)
+
+Run the code and make sure Sent and Received both appear in the serial monitor. Next unplug the connection b/t CAN1 and CAN2 (either CANH or CANL) and make sure that only Sent appears in the Serial monitor after that.
 
 # Connection with the Arduino
 Here we are sending/receiving through 1 module so disconnect CAN2. From the Arduino, there should be a CAN shield plugged into it with 2 connectors with CANH and CANL. Screw in 2 wires and connect CANH to CANH of the module and same thing with CANL. Use the code in CAN_Test.ino and for the Teensy, you can use the same code as above, but just with one CAN module (so delete the code for can2). Make sure to comment out sending code if receiving and vice versa.
