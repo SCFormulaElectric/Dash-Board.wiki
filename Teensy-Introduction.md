@@ -9,7 +9,7 @@ The Teensy loader is available as a standalone application that can be downloade
 
 Open the TeensyDuino IDE and the Teensy Loader. In TeensyDuino, go into Tools and change the Board to the Teensy 4.1. Make sure the usb to the Teensy board is plugged in and make sure the port is correct (also under Tools).
 
-For Macs: Under, Arduino 1.8.x Software Development, select the Macintosh Complete Software also [here](https://www.pjrc.com/teensy/td_157/Teensyduino_MacOS_Catalina.zip).
+**For Macs**: Under, Arduino 1.8.x Software Development, select the Macintosh Complete Software also [here](https://www.pjrc.com/teensy/td_157/Teensyduino_MacOS_Catalina.zip).
 
 # Quick Test
 You can also refer to [this video](https://www.youtube.com/watch?v=az9oHKhK7Uc) for this section. 
