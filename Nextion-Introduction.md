@@ -8,7 +8,7 @@ Download the Nextion IDE [here](https://nextion.tech/nextion-editor/). IDE avail
 Select the appropriate Nextion screen. 
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image7.png|alt=octocat]]
 
-Select the orientation.
+Select the orientation (Horizontal is preferred).
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/nextion_photos/image3.png|alt=octocat]]
 
 Select the font. EXTREMELY IMPORTANT STEP. WITHOUT SETTING A FONT, THE FILE WILL NOT UPLOAD
