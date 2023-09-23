@@ -35,12 +35,17 @@ This is an interactive simulation. Notice when you click on one of the buttons, 
 
 # Hardware Setup
 
+## Connecting the Nextion display to your PC via a microcontroller
+
+To send information from the VCU to the display, it must be connected through a microcontroller. To emulate this connection while configuring the display through your PC, you need to connect the microcontroller appropriately. Once this connection is made, you can follow the same further steps to setup the display and send information to it.
+
+If you are connecting the display directly to the PC without a microcontroller, you will need a TTL adapter. 
+
 To flash the Nextion screen, you need the TTL adapter. Follow the connections from the Nextion to the TTL adapter as follows:
+
 [[https://github.com/SCFormulaElectric/Dash-Board/blob/main/Photos/ttladapterWithWires.jpg]]
 
-An alternate way to flash the Nextion is through a micro sd card. The Nextion also comes with its own adapter, but it's unreliable and not recommended.
-
-# Quick Test
+An alternate way to flash the Nextion is through a micro sd card. The Nextion also comes with its own adapter, but it's unreliable and hence not recommended. 
 
 # Coding Nextion
 Walks through snippets of code to explain
@@ -66,3 +71,5 @@ if (HWSERIAL.available() > 0) {
     Serial.println(incomingByte, HEX);
 }
 ```
+
+# Sending information from the VCU to the dashboard display via the microcontoller
